@@ -367,3 +367,5 @@
 @@||englishclub.com^
 @@||.mathekalender.de^
 @@||mathekalender.de^
+@@||isquad.de^
+@@||.isquad.de^
