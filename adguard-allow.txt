@@ -371,3 +371,11 @@
 @@||.isquad.de^
 @@||.meetone.io^
 @@||meetone.io^
+@@||sentry.io^
+@@||.sentry.io^
+@@||anybookreader.de^
+@@||.anybookreader.de^
+@@||computerchess.com^
+@@||.computerchess.com^
+@@||anybookreader.com^
+@@||.anybookreader.com^
